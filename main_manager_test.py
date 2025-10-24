@@ -1,3 +1,5 @@
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 # main_manager_test.py
 from db_helper import DBHelper
 from library_manager import BookManager

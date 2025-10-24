@@ -1,3 +1,5 @@
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 from dataclasses import dataclass
 from typing import Optional
 

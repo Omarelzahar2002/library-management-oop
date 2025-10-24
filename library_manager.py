@@ -1,4 +1,5 @@
-# library_manager.py
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 from abc import ABC, abstractmethod
 from typing import List, Any
 from db_helper import DBHelper

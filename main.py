@@ -1,3 +1,5 @@
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 from db_helper import DBHelper
 from models import Book, Member
 

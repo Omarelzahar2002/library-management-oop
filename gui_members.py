@@ -1,3 +1,5 @@
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 import tkinter as tk
 from tkinter import ttk, messagebox
 from db_helper import DBHelper

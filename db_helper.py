@@ -1,3 +1,5 @@
+# Author: Omar Elzahar | Python OOP Project | 2025
+
 import sqlite3
 from typing import List, Optional
 
